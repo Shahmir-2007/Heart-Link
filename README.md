@@ -1,4 +1,4 @@
-# HeartLink – Cyber Dating Demo  
+# HeartLink – Cyber Dating Demo  .
 **BS Cyber Security Final Year Project**
 
 Educational demonstration of how a dating-style website can harvest a visitor’s **precise geolocation** and **public IP address** after obtaining consent through a flirtatious (non-vulgar) social-engineering prompt.
